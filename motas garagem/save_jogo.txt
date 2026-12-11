@@ -1,0 +1,41 @@
+0
+True
+False
+False
+False
+False
+False
+False
+0
+2026-09-07T20:05:12.047943
+4
+Desafiador de Asfalto
+Ultrapassa 20 obstáculos/carros
+pontos
+20
+30
+False
+2
+Rico da Estrada
+Acumula 25 moedas numa só corrida
+moedas_corrida
+25
+60
+False
+0
+Primeira Viagem
+Apanha um total de 5 moedas em jogo
+moedas
+5
+15
+False
+0
+Turbo Humano
+Usa o item Nitro (Boost) 5 vezes
+boosts
+5
+75
+False
+0
+0
+2

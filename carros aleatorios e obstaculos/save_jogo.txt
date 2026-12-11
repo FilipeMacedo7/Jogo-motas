@@ -1,0 +1,41 @@
+0
+True
+False
+False
+False
+False
+False
+False
+0
+2026-09-07T20:03:23.484580
+4
+Acelerado
+Usa o item Nitro (Boost) 3 vezes
+boosts
+3
+40
+False
+0
+Velocidade Noturna
+Apanha 10 moedas no total
+moedas
+10
+35
+False
+0
+Piloto de Elite
+Ultrapassa 50 obstáculos no total
+pontos
+50
+100
+False
+0
+Primeira Viagem
+Apanha um total de 5 moedas em jogo
+moedas
+5
+15
+False
+0
+0
+0

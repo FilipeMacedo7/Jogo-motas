@@ -1,0 +1,41 @@
+4022
+True
+False
+True
+False
+False
+False
+True
+12287
+2026-12-11T18:47:44.108801
+4
+Rico da Estrada
+Acumula 25 moedas numa só corrida
+moedas_corrida
+25
+60
+False
+0
+Velocidade Noturna
+Apanha 10 moedas no total
+moedas
+10
+35
+False
+0
+Piloto de Elite
+Ultrapassa 50 obstáculos no total
+pontos
+50
+100
+False
+0
+Desafiador de Asfalto
+Ultrapassa 20 obstáculos/carros
+pontos
+20
+30
+False
+0
+154
+1700

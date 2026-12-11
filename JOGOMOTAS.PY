@@ -38,7 +38,7 @@ ESTRADA_ESQ = 100
 ESTRADA_LARGURA = LARGURA - 200  # A estrada vai de 100 até 500
 
 # LOCALIZADOR DE PASTAS
-PASTA_PROJETO = r"C:\Users\LEGION\OneDrive\Talento exs\Jogo carros obstaculos etc"
+PASTA_PROJETO = os.path.dirname(os.path.abspath(__file__))
 
 FICHEIRO_SAVE = os.path.join(PASTA_PROJETO, "save_jogo.txt")
 PASTA_CARROS = os.path.join(PASTA_PROJETO, "carros aleatorios e obstaculos")
